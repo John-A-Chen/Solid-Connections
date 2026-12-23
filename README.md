@@ -2,7 +2,7 @@
 
 A step counter you clip to your clothes, made by our four-person team, Solid Connections. It has our own circuit board and a 3D-printed case inspired by a Tamagotchi.
 
-![The step tracker worn on the hip](Documentation/Images/photo-device-worn-on-shirt.jpg)
+![The step tracker worn on the hip](docs/media/photo-device-worn-on-shirt.jpg)
 
 [Read the full write-up on my portfolio](https://john-a-chen.github.io/projects/solid-connections.html)
 
@@ -29,13 +29,13 @@ One bug is not solved: self-test fails when the Z axis points up. It is probably
 
 | To see | Open |
 | --- | --- |
-| The board in Altium | `Electronics/Altium_Project/Solid Connections/Solid Connections.PrjPcb` |
-| Parts list | `Electronics/BOM/` |
-| Case CAD | `CAD/Assemblies/` |
-| Files to print | `CAD/Print_Exports/` |
-| Photos and diagrams | `Documentation/` |
+| The board in Altium | `electronics/Altium_Project/Solid Connections/Solid Connections.PrjPcb` |
+| Parts list | `electronics/BOM/` |
+| Case CAD | `cad/Assemblies/` |
+| Files to print | `print/` |
+| Photos and diagrams | `docs/` |
 
-`Firmware/Vendor/` holds other people's ESP32 examples, not our work. `Archive/` holds old versions.
+`firmware/Vendor/` holds other people's ESP32 examples, not our work. `archive/` holds old versions.
 
 ## License
 

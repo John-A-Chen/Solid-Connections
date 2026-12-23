@@ -12,3 +12,6 @@ Thumbs.db
 # VS Code browse database artifacts
 .vscode/browse.vc.db*
 .vscode/
+~$*
+__pycache__/
+*.pyc
